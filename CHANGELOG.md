@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update peter-evans/create-pull-request action to v8.1.4 by @renovate[bot] in [#199](https://github.com/nicholas-fedor/agh-cli/pull/199)
 - Add a security policy by @nicholas-fedor in [#197](https://github.com/nicholas-fedor/agh-cli/pull/197)
 - Build with the go 1.27.5 toolchain by @nicholas-fedor in [#195](https://github.com/nicholas-fedor/agh-cli/pull/195)
 - Update nicholas-fedor/govulncheck-action action to v1.1.3 by @renovate[bot] in [#193](https://github.com/nicholas-fedor/agh-cli/pull/193)
@@ -17,6 +18,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Update sigstore/cosign-installer action to v4.1.4 by @renovate[bot] in [#189](https://github.com/nicholas-fedor/agh-cli/pull/189)
 - Update github/codeql-action digest to 915412f by @renovate[bot] in [#188](https://github.com/nicholas-fedor/agh-cli/pull/188)
 - Update anchore/sbom-action action to v0.24.4 by @renovate[bot] in [#186](https://github.com/nicholas-fedor/agh-cli/pull/186)
+
+### Fixed
+
+- Resolve gosec findings by @nicholas-fedor in [#201](https://github.com/nicholas-fedor/agh-cli/pull/201)
 
 ## [0.2.0] - 2026-11-21
 
