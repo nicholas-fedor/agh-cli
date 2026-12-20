@@ -27,6 +27,7 @@ These instructions apply to automated contributors working in this repository.
 - Never change `issues.fix` away from `true` in the golangci-lint configuration. Autofix is intentional.
 - For a one-off non-mutating lint check, use the CLI flag `--fix=false`; do not copy or modify the configuration.
 - Do not add file-wide `//nolint` directives. Suppressions are item-scoped, specific, and require a concrete reason.
+- Suppress a verified gosec false positive with `// #nosec <rule> -- <reason>` on the flagged line. The standalone gosec scan in the security workflow ignores `//nolint`.
 - Do not weaken lint policy merely to silence a finding.
 - Do not commit credentials, real `config.yaml` files, tokens, or private endpoints.
 

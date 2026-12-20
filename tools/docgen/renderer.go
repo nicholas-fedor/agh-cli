@@ -45,7 +45,7 @@ type hugoRenderer struct {
 
 const (
 	// Permission mode for created directories.
-	dirPerms = 0o755
+	dirPerms = 0o750
 
 	// Permission mode for created files.
 	filePerms = 0o600
