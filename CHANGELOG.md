@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Add a security policy by @nicholas-fedor in [#197](https://github.com/nicholas-fedor/agh-cli/pull/197)
 - Build with the go 1.27.5 toolchain by @nicholas-fedor in [#195](https://github.com/nicholas-fedor/agh-cli/pull/195)
 - Update nicholas-fedor/govulncheck-action action to v1.1.3 by @renovate[bot] in [#193](https://github.com/nicholas-fedor/agh-cli/pull/193)
 - Update github/codeql-action digest to 536ab0c by @renovate[bot] in [#192](https://github.com/nicholas-fedor/agh-cli/pull/192)
