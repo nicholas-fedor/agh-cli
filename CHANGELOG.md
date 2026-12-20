@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update module github.com/zalando/go-keyring to v0.2.9 by @renovate[bot] in [#200](https://github.com/nicholas-fedor/agh-cli/pull/200)
 - Update peter-evans/create-pull-request action to v8.1.4 by @renovate[bot] in [#199](https://github.com/nicholas-fedor/agh-cli/pull/199)
 - Add a security policy by @nicholas-fedor in [#197](https://github.com/nicholas-fedor/agh-cli/pull/197)
 - Build with the go 1.27.5 toolchain by @nicholas-fedor in [#195](https://github.com/nicholas-fedor/agh-cli/pull/195)
