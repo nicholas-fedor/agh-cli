@@ -55,6 +55,7 @@ CLI for managing multiple AdGuard Home instances
   - [Build](#build)
 - [Documentation](#documentation)
 - [Go Library](#go-library)
+- [Security](#security)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -682,6 +683,12 @@ Library highlights:
 - Feature-scoped interfaces for clients, filtering, rewriting, DNS, DHCP, TLS, safety services, and more.
 - Generated Mockery doubles for consumer-level unit tests.
 - Offline fuzz, integration, and HTTP contract test coverage.
+
+---
+
+## Security
+
+Report vulnerabilities privately and never in a public issue. See [SECURITY.md](SECURITY.md) for how to report one and what to expect.
 
 ---
 
