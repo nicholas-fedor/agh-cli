@@ -18,6 +18,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Update github/codeql-action digest to 915412f by @renovate[bot] in [#188](https://github.com/nicholas-fedor/agh-cli/pull/188)
 - Update anchore/sbom-action action to v0.24.4 by @renovate[bot] in [#186](https://github.com/nicholas-fedor/agh-cli/pull/186)
 
+### Fixed
+
+- Resolve gosec findings by @nicholas-fedor in [#201](https://github.com/nicholas-fedor/agh-cli/pull/201)
+
 ## [0.2.0] - 2026-11-21
 
 ### Changed
