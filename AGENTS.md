@@ -5,7 +5,8 @@ These instructions apply to automated contributors working in this repository.
 ## Repository facts
 
 - Module: `github.com/nicholas-fedor/agh-cli`
-- Go version: the `go` directive in `go.mod`
+- Minimum Go version: the `go` directive in `go.mod`
+- Build toolchain: the `toolchain` directive in `go.mod`, which CI and releases use
 - Public library: `pkg/adguard`
 - CLI entry point: `main.go`
 - Canonical command tree: `cmd.NewRootCommand()`
@@ -88,7 +89,8 @@ Every command tree must be constructed fresh:
 
 ## Go and comment conventions
 
-- The `go` directive in `go.mod` sets the syntax and standard library baseline.
+- The `go` directive in `go.mod` sets the syntax and standard library baseline. It names a language version, such as `1.27`, with no patch number. Raise it only to adopt a newer language version or standard library API.
+- The `toolchain` directive names the exact Go release that every CI job and release build uses. A standard library security fix is a `toolchain` bump, which Renovate proposes.
 - After a Go toolchain upgrade, run `task modernize`. It fails when the `go fix` modernizers would change the code, and `task modernize FIX=true` applies them.
 - Prefer `errors.AsType`, `errors.Join`, `slices`, `maps`, and iterator helpers where appropriate.
 - Use short, consistent receivers: `c` for `Client`, `i` for `Instance`, `m` for `Manager`, `t` for `TableWriter`.

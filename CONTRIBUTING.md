@@ -139,7 +139,8 @@ Each package must have package documentation, preferably in `doc.go`.
 
 ### Go conventions
 
-- The `go` directive in `go.mod` sets the language and standard library baseline.
+- The `go` directive in `go.mod` sets the language and standard library baseline. It names a language version, such as `1.27`, with no patch number. Raise it only to adopt a newer language version or standard library API.
+- The `toolchain` directive names the exact Go release that every CI job and release build uses. A standard library security fix is a `toolchain` bump, which Renovate proposes.
 - Use modern standard-library APIs such as `errors.AsType`, `errors.Join`, `slices`, `maps`, and iterator helpers where applicable.
 - Use short, consistent receiver names: `c` for `Client`, `i` for `Instance`, `m` for `Manager`, `t` for `TableWriter`.
 - Do not mix pointer and value receivers on one type.
