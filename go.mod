@@ -1,6 +1,8 @@
 module github.com/nicholas-fedor/agh-cli
 
-go 1.27.1
+go 1.27
+
+toolchain go1.27.5
 
 require (
 	github.com/spf13/cobra v1.10.2
