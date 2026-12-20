@@ -282,7 +282,7 @@ func Load(path string) (*Manager, error) {
 //   - error: a wrapped error when the file is missing, is not a regular file, or
 //     cannot be read.
 func readConfigSource(path string) ([]byte, fs.FileInfo, error) {
-	file, openErr := os.Open(path)
+	file, openErr := os.Open(path) // #nosec G304 -- The operator chooses the configuration file.
 	if openErr != nil {
 		return nil, nil, fmt.Errorf("open config %q: %w", path, openErr)
 	}
@@ -378,7 +378,7 @@ func stampPath(path string) (fileStamp, error) {
 		return fileStamp{}, fmt.Errorf("inspect config %q: %w", path, err)
 	}
 
-	contents, readErr := os.ReadFile(path)
+	contents, readErr := os.ReadFile(path) // #nosec G304 -- The operator chooses the configuration file.
 	if readErr != nil {
 		return fileStamp{}, fmt.Errorf("read config %q: %w", path, readErr)
 	}

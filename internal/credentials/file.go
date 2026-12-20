@@ -120,7 +120,7 @@ func pathError(err error) error {
 //   - error: a wrapped ErrFileNotFound, ErrFileTooLarge, or ErrFileUnreadable
 //     error carrying the path but never the file contents.
 func readCredentialFile(filePath string) ([]byte, error) {
-	file, err := os.Open(filePath)
+	file, err := os.Open(filePath) // #nosec G304 -- The operator names the credential file in their own configuration.
 	if err != nil {
 		return nil, fmt.Errorf("read credential file %q: %w", filePath, pathError(err))
 	}

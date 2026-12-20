@@ -162,12 +162,14 @@ Use scoped golangci-lint configuration for recurring policy. The repository curr
 
 Never modify lint configuration merely to hide a new finding.
 
+The security workflow also runs gosec on its own and ignores `nolint` directives. Suppress a verified gosec false positive with `// #nosec <rule> -- <justification>` on the flagged line.
+
 ## Development commands
 
 The Taskfile is the canonical cross-platform interface. Run `task --list` to see every task.
 
 | Action | Task |
-|---|---|
+| --- | --- |
 | Build | `task build` |
 | Test with race detection and the coverage gate | `task test` |
 | Fuzz | `task fuzz` |
@@ -274,7 +276,7 @@ Configuration lookup order is:
 The per-user file is `agh-cli/config.yaml` under the platform configuration root:
 
 | Platform | Path |
-|----------|------|
+| ---------- | ------ |
 | Linux and other Unix | `$XDG_CONFIG_HOME/agh-cli/config.yaml`, defaulting to `~/.config/agh-cli/config.yaml` |
 | macOS | `~/Library/Application Support/agh-cli/config.yaml` |
 | Windows | `%AppData%\agh-cli\config.yaml` |

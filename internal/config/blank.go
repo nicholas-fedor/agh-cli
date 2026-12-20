@@ -56,7 +56,7 @@ func HasContent(path string) (bool, error) {
 		return false, fmt.Errorf("inspect config %q: %w", path, ErrConfigNotRegular)
 	}
 
-	data, err := os.ReadFile(path)
+	data, err := os.ReadFile(path) // #nosec G304 -- The operator chooses the configuration file.
 	if err != nil {
 		return false, fmt.Errorf("inspect config %q: %w", path, ErrConfigUnreadable)
 	}

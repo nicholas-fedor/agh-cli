@@ -19,7 +19,7 @@ import (
 //   - []Rule: presence-aware rules decoded from the file.
 //   - error: a wrapped read or parse error.
 func ParseRulesFile(path string) ([]Rule, error) {
-	data, err := os.ReadFile(path)
+	data, err := os.ReadFile(path) // #nosec G304 -- The operator names the rules file on the command line.
 	if err != nil {
 		return nil, fmt.Errorf("read file: %w", err)
 	}
