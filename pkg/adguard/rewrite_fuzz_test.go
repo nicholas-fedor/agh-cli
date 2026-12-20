@@ -265,13 +265,11 @@ func assertRewriteFuzzRequestJSON(
 	}
 	assertRewriteFuzzUpdate(tb, wireUpdate, update)
 
-	encoded, err := json.Marshal(rewriteSettings{Enabled: new(settings.Enabled)})
-	if err != nil {
-		tb.Fatalf("encode rewrite settings request: %v", err)
-	}
+	encoded, _ := json.Marshal(rewriteSettings{Enabled: new(settings.Enabled)})
+
 	var fields map[string]any
 
-	err = json.Unmarshal(encoded, &fields)
+	err := json.Unmarshal(encoded, &fields)
 	if err != nil {
 		tb.Fatalf("decode rewrite settings request: %v", err)
 	}
