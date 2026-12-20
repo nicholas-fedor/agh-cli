@@ -10,6 +10,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update module golang.org/x/sys to v0.51.0 by @renovate[bot] in [#208](https://github.com/nicholas-fedor/agh-cli/pull/208)
+
+## [0.2.1] - 2026-12-20
+
+### Chores
+
+- Update module github.com/stretchr/objx to v0.9.0 by @renovate[bot] in [#205](https://github.com/nicholas-fedor/agh-cli/pull/205)
+- Update alpine docker tag to v3.25.1 by @renovate[bot] in [#204](https://github.com/nicholas-fedor/agh-cli/pull/204)
 - Update module github.com/zalando/go-keyring to v0.2.9 by @renovate[bot] in [#200](https://github.com/nicholas-fedor/agh-cli/pull/200)
 - Update peter-evans/create-pull-request action to v8.1.4 by @renovate[bot] in [#199](https://github.com/nicholas-fedor/agh-cli/pull/199)
 - Add a security policy by @nicholas-fedor in [#197](https://github.com/nicholas-fedor/agh-cli/pull/197)
@@ -197,7 +205,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Compare Releases
 
-- [unreleased](https://github.com/nicholas-fedor/agh-cli/compare/v0.2.0...HEAD)
+- [unreleased](https://github.com/nicholas-fedor/agh-cli/compare/v0.2.1...HEAD)
+- [0.2.1](https://github.com/nicholas-fedor/agh-cli/compare/v0.2.0...v0.2.1)
 - [0.2.0](https://github.com/nicholas-fedor/agh-cli/compare/v0.1.3...v0.2.0)
 - [0.1.3](https://github.com/nicholas-fedor/agh-cli/compare/v0.1.2...v0.1.3)
 - [0.1.2](https://github.com/nicholas-fedor/agh-cli/compare/v0.1.1...v0.1.2)
