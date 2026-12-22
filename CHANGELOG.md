@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update securego/gosec action to v2.31.0 by @renovate[bot] in [#214](https://github.com/nicholas-fedor/agh-cli/pull/214)
 - Update module golang.org/x/term to v0.49.0 by @renovate[bot] in [#210](https://github.com/nicholas-fedor/agh-cli/pull/210)
 - Update step-security/harden-runner action to v2.24.1 by @renovate[bot] in [#209](https://github.com/nicholas-fedor/agh-cli/pull/209)
 - Update module golang.org/x/sys to v0.51.0 by @renovate[bot] in [#208](https://github.com/nicholas-fedor/agh-cli/pull/208)
