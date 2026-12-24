@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update codecov/codecov-action action to v7.2.0 by @renovate[bot] in [#219](https://github.com/nicholas-fedor/agh-cli/pull/219)
 - Update nicholas-fedor/go-proxy-pull-action action to v1.1.53 by @renovate[bot] in [#217](https://github.com/nicholas-fedor/agh-cli/pull/217)
 - Update nicholas-fedor/actionlint-action action to v1.0.20 by @renovate[bot] in [#216](https://github.com/nicholas-fedor/agh-cli/pull/216)
 - Update securego/gosec action to v2.31.0 by @renovate[bot] in [#214](https://github.com/nicholas-fedor/agh-cli/pull/214)
