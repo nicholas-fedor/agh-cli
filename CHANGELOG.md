@@ -10,6 +10,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update golangci/golangci-lint-action action to v10 by @renovate[bot] in [#211](https://github.com/nicholas-fedor/agh-cli/pull/211)
+
+## [0.2.2] - 2027-01-02
+
+### Chores
+
 - Update copyright year to 2027 by @nicholas-fedor in [#230](https://github.com/nicholas-fedor/agh-cli/pull/230)
 - Update peter-evans/create-pull-request action to v8.1.6 by @renovate[bot] in [#228](https://github.com/nicholas-fedor/agh-cli/pull/228)
 - Update peter-evans/create-pull-request action to v8.1.5 by @renovate[bot] in [#226](https://github.com/nicholas-fedor/agh-cli/pull/226)
@@ -216,7 +222,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Compare Releases
 
-- [unreleased](https://github.com/nicholas-fedor/agh-cli/compare/v0.2.1...HEAD)
+- [unreleased](https://github.com/nicholas-fedor/agh-cli/compare/v0.2.2...HEAD)
+- [0.2.2](https://github.com/nicholas-fedor/agh-cli/compare/v0.2.1...v0.2.2)
 - [0.2.1](https://github.com/nicholas-fedor/agh-cli/compare/v0.2.0...v0.2.1)
 - [0.2.0](https://github.com/nicholas-fedor/agh-cli/compare/v0.1.3...v0.2.0)
 - [0.1.3](https://github.com/nicholas-fedor/agh-cli/compare/v0.1.2...v0.1.3)
