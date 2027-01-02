@@ -8,6 +8,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Switch to install-cosign-action by @nicholas-fedor in [#233](https://github.com/nicholas-fedor/agh-cli/pull/233)
+
 ### Chores
 
 - Update golangci/golangci-lint-action action to v10 by @renovate[bot] in [#211](https://github.com/nicholas-fedor/agh-cli/pull/211)
