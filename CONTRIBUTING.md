@@ -121,7 +121,7 @@ Do not create `wiring.go` or `output.go` aggregation files under `cmd`.
 Every Go file starts with:
 
 ```go
-// Copyright (c) 2026 - Nicholas Fedor <nick@nickfedor.com>
+// Copyright (c) 2027 - Nicholas Fedor <nick@nickfedor.com>
 // SPDX-License-Identifier: AGPL-3.0-or-later
 ```
 
