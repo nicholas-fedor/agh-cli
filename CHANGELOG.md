@@ -14,6 +14,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update peter-evans/create-pull-request action to v8.1.7 by @renovate[bot] in [#235](https://github.com/nicholas-fedor/agh-cli/pull/235)
 - Update golangci/golangci-lint-action action to v10 by @renovate[bot] in [#211](https://github.com/nicholas-fedor/agh-cli/pull/211)
 
 ## [0.2.2] - 2027-01-02
