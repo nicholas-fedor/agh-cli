@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update copyright year to 2027 by @nicholas-fedor in [#230](https://github.com/nicholas-fedor/agh-cli/pull/230)
 - Update peter-evans/create-pull-request action to v8.1.6 by @renovate[bot] in [#228](https://github.com/nicholas-fedor/agh-cli/pull/228)
 - Update peter-evans/create-pull-request action to v8.1.5 by @renovate[bot] in [#226](https://github.com/nicholas-fedor/agh-cli/pull/226)
 - Update nicholas-fedor/actionlint-action action to v1.0.21 by @renovate[bot] in [#224](https://github.com/nicholas-fedor/agh-cli/pull/224)
